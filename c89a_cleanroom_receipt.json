@@ -1,0 +1,135 @@
+{
+  "ast_zero_float_audit": {
+    "banned_imports": [],
+    "div_ops": 0,
+    "float_consts": 0,
+    "float_names": 0,
+    "ok": true
+  },
+  "certificate_bytes": 4929767,
+  "certificate_file": "upper-bound-exact/certificate/cert_c89a_k4_ub.json.gz",
+  "certificate_sha256": "e4d5bdc7354c459ba86031847f290802dabd7769ef77b91ee63004b6ac0e8222",
+  "compile_cmd": "cc -O3 -std=c99 -Wall -Wextra -Werror -fopenmp verify_c89a_engine.c -o verify_c89a_engine",
+  "exact_computation": {
+    "N_blu_raw": "21605151334444656896923374225533453813653461276909604567486799804809732472944",
+    "N_red_raw": "21527926758749201236017138588713866789424390706297452249732043424779262804080",
+    "N_tot_raw": "43133078093193858132940512814247320603077851983207056817218843229588995277024",
+    "check_primes": [
+      1073741621,
+      1073741567
+    ],
+    "crt_modulus_bits": 300,
+    "crt_primes": [
+      1073741789,
+      1073741783,
+      1073741741,
+      1073741723,
+      1073741719,
+      1073741717,
+      1073741689,
+      1073741671,
+      1073741663,
+      1073741651
+    ],
+    "decimal_24d_floor": "0.030138830122919501776656",
+    "matches_claimed_exact_fraction": true,
+    "max_possible_bits": 261,
+    "raw_den": "1431146395439970836160557304038589125760067298740361308753163627285517220970496",
+    "reduced_den": "44723324857499088630017415751205910180002103085636290898536363352672413155328",
+    "reduced_num": "1347908690412308066654391025445228768846182874475220525538088850924656102407",
+    "strictly_below_0_0301388301229196": true,
+    "strictly_below_Iqb2026": true,
+    "strictly_below_Sta2026": true
+  },
+  "negative_controls": [
+    {
+      "control": "NC1_asymmetric_Fq_tamper",
+      "reason": "SYMMETRY_FQ_TRANSPOSE_FAIL: (0,62,0,0): 11019672 != 11019671",
+      "rejected": true
+    },
+    {
+      "control": "NC2_Fq_out_of_range",
+      "reason": "DOMAIN_FQ_OUT_OF_RANGE: F_q[0][0][0][0]=16777217 (D=16777216)",
+      "rejected": true
+    },
+    {
+      "control": "NC3_zero_weight",
+      "reason": "DOMAIN_WEIGHT_NONPOSITIVE: W_q[0][0]=0",
+      "rejected": true
+    },
+    {
+      "control": "NC4_symmetric_1ulp_Fq_tamper",
+      "reason": "TOTAL mod 1073741789 changed from 779542247 to 374352928",
+      "rejected": true
+    },
+    {
+      "control": "NC5_tightened_ub_0.0301388301229195",
+      "reason": "exact c_4(W) strictly exceeds 301388301229195/10^16",
+      "rejected": true
+    },
+    {
+      "control": "NC6_sha256_tamper",
+      "reason": "SHA256 mismatch: 33320d2ebb11d4cf... != e4d5bdc7354c459b...",
+      "rejected": true
+    }
+  ],
+  "negative_controls_passed": 6,
+  "schema_summary": {
+    "D": 16777216,
+    "W_sum": 503316504,
+    "m": 7680,
+    "w_max": 86600,
+    "w_min": 47038
+  },
+  "synthetic_m4_selftests": [
+    {
+      "K": 4,
+      "N_blu": 246187177814167,
+      "N_red": 30073257076992,
+      "N_tot": 276260434891159,
+      "case": 0,
+      "diag_cc": 0,
+      "exact_match": true,
+      "n": 6,
+      "q": 3
+    },
+    {
+      "K": 3,
+      "N_blu": 234900424031568,
+      "N_red": 1596331195445998,
+      "N_tot": 1831231619477566,
+      "case": 1,
+      "diag_cc": 1,
+      "exact_match": true,
+      "n": 6,
+      "q": 3
+    },
+    {
+      "K": 5,
+      "N_blu": 368332876361412,
+      "N_red": 25415872067616,
+      "N_tot": 393748748429028,
+      "case": 2,
+      "diag_cc": 0,
+      "exact_match": true,
+      "n": 6,
+      "q": 3
+    },
+    {
+      "K": 2,
+      "N_blu": 0,
+      "N_red": 69204569479916,
+      "N_tot": 69204569479916,
+      "case": 3,
+      "diag_cc": 1,
+      "exact_match": true,
+      "n": 5,
+      "q": 3
+    }
+  ],
+  "target": "C_89a [Du2026-89a] (Ramsey multiplicity of K_4 <= 0.0301388301229196*)",
+  "upstream_commit": "7a90379e6ccdb4b74fc9b5367e3d151960dbc837",
+  "upstream_repo": "math-optimization-problems/c89a-ramsey-multiplicity-constant",
+  "verifier_c_sha256": "69fdb2bb08e4bc411a87937dd93d7630ce735e8293b0d89f64bc7f082dff394e",
+  "verifier_py_sha256": "c699bd1da33427c3a7e386a5cdf95a1150b8c7ec93136bb9340432c6d3a9aa2e"
+}
